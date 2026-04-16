@@ -1,11 +1,11 @@
-# 📊 Vrinda Store Data Analysis Dashboard
+#  Vrinda Store Data Analysis Dashboard
 
-## 📌 Project Overview
+##  Project Overview
 This project presents an interactive Excel dashboard analyzing the annual sales performance of Vrinda Store (2022). The dashboard provides insights into sales trends, customer demographics, order channels, and regional performance.
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 - Analyze overall sales and order trends
 - Identify top-performing states and categories
 - Understand customer demographics (age & gender)
@@ -13,7 +13,7 @@ This project presents an interactive Excel dashboard analyzing the annual sales 
 
 ---
 
-## 🛠 Tools & Techniques Used
+##  Tools & Techniques Used
 - Microsoft Excel
 - Pivot Tables & Pivot Charts
 - Data Cleaning & Transformation
@@ -22,7 +22,7 @@ This project presents an interactive Excel dashboard analyzing the annual sales 
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 - Amazon contributes the highest share of orders (~35%)
 - Women contribute higher sales (~60%) compared to men
 - Top performing states include Karnataka, Uttar Pradesh, and Tamil Nadu
@@ -30,7 +30,7 @@ This project presents an interactive Excel dashboard analyzing the annual sales 
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 - Interactive filters (Month, Channel, Category)
 - Orders vs Sales comparison
 - Sales distribution by gender and age
@@ -39,18 +39,18 @@ This project presents an interactive Excel dashboard analyzing the annual sales 
 
 ---
 
-## 📁 Files in Repository
+##  Files in Repository
 - Vrinda Store Data Analysis.xlsx → Main Excel Dashboard
 - dashboard.png → Dashboard Preview Image
 
 ---
 
-## 🚀 How to Use
+##  How to Use
 1. Download the Excel file from this repository
 2. Open in Microsoft Excel
 3. Use slicers to interact with the dashboard
 
 ---
 
-## 📌 Conclusion
+##  Conclusion
 This dashboard helps in understanding business performance and supports data-driven decision-making using Excel.
