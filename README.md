@@ -39,11 +39,6 @@ This project presents an interactive Excel dashboard analyzing the annual sales 
 
 ---
 
-## 📸 Dashboard Preview
-![Dashboard](dashboard.png)
-
----
-
 ## 📁 Files in Repository
 - Vrinda Store Data Analysis.xlsx → Main Excel Dashboard
 - dashboard.png → Dashboard Preview Image
